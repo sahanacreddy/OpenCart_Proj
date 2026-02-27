@@ -1,0 +1,57 @@
+17:21:43.061 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@131fcb6f: 17 ms
+17:21:43.080 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@562c877a: 10 ms
+17:21:43.094 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@3b569985: 13 ms
+17:21:43.106 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@22d1886d: 12 ms
+17:21:43.106 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@7df60067: 0 ms
+17:22:22.255 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\sc261\eclipse-workspace1\OpencartV1.2\Master-testng.xml
+
+17:22:32.172 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+17:22:44.126 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+17:22:47.307 [main] INFO  testCases.TC003_LoginDDT - **************** Finished TC_003 LoginTest DDT ******************
+17:22:47.311 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+17:22:59.185 [main] INFO  testCases.TC003_LoginDDT - **************** Finished TC_003 LoginTest DDT ******************
+17:22:59.185 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+17:23:10.005 [main] INFO  testCases.TC003_LoginDDT - **************** Finished TC_003 LoginTest DDT ******************
+17:23:10.005 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+17:23:12.385 [main] INFO  testCases.TC003_LoginDDT - **************** Finished TC_003 LoginTest DDT ******************
+19:50:08.244 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\sc261\eclipse-workspace1\OpencartV1.2\grouping.xml
+
+19:50:29.114 [main] INFO  testCases.TC001_AccountRegistratonTest - ********** Starting TC001_AccountRegistratonTest ***************
+19:50:29.315 [main] INFO  testCases.TC001_AccountRegistratonTest - Clicked on My Account Link
+19:50:29.998 [main] INFO  testCases.TC001_AccountRegistratonTest - Clicked on Register Link
+19:50:30.006 [main] INFO  testCases.TC001_AccountRegistratonTest - Providing customer details
+19:50:31.519 [main] INFO  testCases.TC001_AccountRegistratonTest - Validating expected message
+19:50:31.554 [main] INFO  testCases.TC001_AccountRegistratonTest - ****** Finished *******
+19:50:39.074 [main] INFO  testCases.TC002_LoginClass - *********Starting Login Test***********
+19:50:41.188 [main] INFO  testCases.TC002_LoginClass - **************** Finished TC_001 LoginTest ******************
+19:57:44.858 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\sc261\eclipse-workspace1\OpencartV1.2\grouping.xml
+
+19:57:53.216 [main] INFO  testCases.TC002_LoginClass - *********Starting Login Test***********
+19:57:54.964 [main] INFO  testCases.TC002_LoginClass - **************** Finished TC_001 LoginTest ******************
+22:45:03.316 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\sc261\eclipse-workspace1\OpencartV1.2\Master-testng.xml
+
+22:45:34.885 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+22:45:47.201 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+22:45:49.846 [main] INFO  testCases.TC003_LoginDDT - **************** Finished TC_003 LoginTest DDT ******************
+22:45:49.851 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+22:46:01.863 [main] INFO  testCases.TC003_LoginDDT - **************** Finished TC_003 LoginTest DDT ******************
+22:46:01.881 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+22:46:12.790 [main] INFO  testCases.TC003_LoginDDT - **************** Finished TC_003 LoginTest DDT ******************
+22:46:12.794 [main] INFO  testCases.TC003_LoginDDT - *********Starting Login Test DDT***********
+22:46:15.398 [main] INFO  testCases.TC003_LoginDDT - **************** Finished TC_003 LoginTest DDT ******************
+10:38:49.197 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\sc261\eclipse-workspace1\OpencartV1.2\Master-testng.xml
+
+10:39:02.733 [main] INFO  testCases.TC002_LoginClass - *********Starting Login Test***********
+10:39:05.821 [main] INFO  testCases.TC002_LoginClass - **************** Finished TC_001 LoginTest ******************
+10:44:15.631 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\sc261\eclipse-workspace1\OpencartV1.2\grouping.xml
+
+10:44:23.530 [main] INFO  testCases.TC001_AccountRegistratonTest - ********** Starting TC001_AccountRegistratonTest ***************
+10:44:23.695 [main] INFO  testCases.TC001_AccountRegistratonTest - Clicked on My Account Link
+10:44:24.401 [main] INFO  testCases.TC001_AccountRegistratonTest - Clicked on Register Link
+10:44:24.406 [main] INFO  testCases.TC001_AccountRegistratonTest - Providing customer details
